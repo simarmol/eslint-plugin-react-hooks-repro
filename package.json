@@ -1,0 +1,16 @@
+{
+  "name": "eslint-plugin-react-hooks-repro",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "https://github.com/simarmol/eslint-plugin-react-hooks-repro.git",
+  "author": "Silvia Marmol <9138378+simarmol@users.noreply.github.com>",
+  "license": "MIT",
+  "dependencies": {
+    "eslint": "9.39.3",
+    "eslint-plugin-react-hooks": "7.0.1",
+    "react": "19.0.0"
+  },
+  "devDependencies": {
+    "eslint-plugin-react": "^7.37.5"
+  }
+}
